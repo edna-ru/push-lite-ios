@@ -20,8 +20,8 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "EDNAPushLite",
-            url: "https://maven-pub.edna.ru/repository/maven-public/com/edna/ios/push-lite/3.2.0/edna-push-lite-3.2.0.zip",
-            checksum: "35e7a5fa90bc66e0e48ba278f397d8a380fb5f557e0e8e683f74f0e495ca6ebf"
+            url: "https://maven-pub.edna.ru/repository/maven-public/com/edna/ios/push-lite/3.3.0/edna-push-lite-3.3.0.zip",
+            checksum: "f229866d286f577efefa8d58aebc26bcfeb62dc207af92a5510fbc154372c337"
         ),
     ]
 )
